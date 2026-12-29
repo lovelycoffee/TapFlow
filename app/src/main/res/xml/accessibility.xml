@@ -1,0 +1,4 @@
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/purpose" android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityEventTypes="typeWindowStateChanged" android:packageNames="local.tapflow"
+    android:canRetrieveWindowContent="false" android:canPerformGestures="true" />

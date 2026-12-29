@@ -1,0 +1,13 @@
+<resources>
+    <string name="app">点序</string>
+    <string name="service">点序 · 手势执行</string>
+    <string name="purpose">由你手动开始，在其他应用上显示取点与停止控件，单次和连续取点均会在松手后实际执行手势；运行时按预设模拟点击、长按和滑动。不读取窗口内容，不联网。可随时在此关闭。</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#007565</item>
+        <item name="android:windowBackground">#F3F6F5</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F3F6F5</item>
+        <item name="android:navigationBarColor">#142F34</item>
+    </style>
+</resources>
